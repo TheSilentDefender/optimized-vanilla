@@ -1,8 +1,8 @@
 {
   "__comment": "For help with the config refer to https://github.com/Flemmli97/Flan/wiki/Config",
   "configVersion": 7,
-  "startingBlocks": 500,
-  "maxClaimBlocks": 5000,
+  "startingBlocks": -1,
+  "maxClaimBlocks": -1,
   "ticksForNextBlock": 600,
   "minClaimsize": 100,
   "defaultClaimDepth": 10,
@@ -20,7 +20,7 @@
   "inspectionItem": "minecraft:stick",
   "inspectionNBT": {},
   "main3dClaims": true,
-  "minHeight3d": 10,
+  "minHeight3d": 15,
   "nearbyClaimsToolDisplay": 24,
   "claimDisplayTime": 600,
   "particleDisplay": false,
@@ -73,11 +73,11 @@
   "inactivityTimeDays": -1,
   "inactivityBlocksMax": 2000,
   "deletePlayerFile": false,
-  "bannedDeletionTime": 30,
+  "bannedDeletionTime": -1,
   "offlineProtectActivation": -1,
   "dynmapIntegration": false,
-  "bluemapIntegration": false,
-  "journeymapIntegration": false,
+  "bluemapIntegration": true,
+  "journeymapIntegration": true,
   "enableLogs": false,
   "defaultGroups": {
     "Visitor": {
@@ -167,14 +167,51 @@
     }
   },
   "globalDefaultPerms": {
-    "*": {
-      "flan:disable_monster_spawn": "ALLFALSE",
-      "flan:edit_potions": "ALLFALSE",
-      "flan:flight": "ALLTRUE",
-      "flan:lock_items": "ALLTRUE",
-      "flan:may_flight": "ALLFALSE",
-      "flan:no_hunger": "ALLFALSE",
-      "flan:teleport": "ALLFALSE"
-    }
+  "*": {
+    "flan:disable_monster_spawn": "TRUE",
+    "flan:explosions": "FALSE",
+    "flan:fire_spread": "FALSE",
+    "flan:wither": "FALSE",
+    "flan:enderman": "FALSE",
+    "flan:lightning": "FALSE",
+    "flan:raid": "FALSE",
+    "flan:piston_border": "FALSE",
+    "flan:water_border": "FALSE",
+
+    "flan:interact_block": "TRUE",
+    "flan:open_container": "TRUE",
+    "flan:animal_interact": "TRUE",
+    "flan:door": "TRUE",
+    "flan:trapdoor": "TRUE",
+    "flan:fence_gate": "TRUE",
+    "flan:button_lever": "TRUE",
+    "flan:pressure_plate": "TRUE",
+    "flan:bed": "TRUE",
+    "flan:enderchest": "TRUE",
+    "flan:enchantment": "TRUE",
+    "flan:anvil": "TRUE",
+    "flan:trading": "TRUE",
+    "flan:portal": "TRUE",
+    "flan:boat": "TRUE",
+    "flan:minecart": "TRUE",
+    "flan:vehicle_pass": "TRUE",
+    "flan:ender_pearl": "TRUE",
+    "flan:pickup": "TRUE",
+    "flan:xp": "TRUE",
+
+    "flan:break": "FALSE",
+    "flan:place": "FALSE",
+    "flan:break_non_living": "FALSE",
+    "flan:bucket": "FALSE",
+    "flan:trample": "FALSE",
+    "flan:hurt_animal": "FALSE",
+    "flan:hurt_player": "FALSE",
+    "flan:hurt_named": "FALSE",
+    "flan:projectiles": "FALSE",
+    "flan:endcrystal_place": "FALSE",
+    "flan:fake_player": "FALSE",
+
+    "flan:lock_items": "ALLTRUE"
   }
+}
 }
