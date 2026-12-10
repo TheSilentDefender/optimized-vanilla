@@ -11,6 +11,11 @@ hash = "086ec970616326d9cbabf8b17597483a6395e2d3ee1c2e8f374b3dd7b13831ae"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
+metafile = true
+
+[[files]]
 file = "mods/async.pw.toml"
 hash = "1a2f93b06f7f844eaa8d5e100e1f187015aa5766fa4f2ac420909e718a735da8"
 metafile = true
@@ -66,6 +71,16 @@ hash = "89babeb1bb20da27028a277c0ac0f85c5772d9d0222dcc010ab6b45d380ba3a9"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "0598bd1828bea4bc97f6af58ececc9fb54c2a07a016270fab68beec0dd2e8234"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "7b9181ec706ba771cd78598dfd78dff295b4f2c7b08b13e1c1a179a0f2564beb"
+metafile = true
+
+[[files]]
 file = "mods/krypton.pw.toml"
 hash = "4d8432eed6984a86acf6c9f056755b3f9082eb8fcb5b3f37e96498e7871e40c9"
 metafile = true
@@ -83,6 +98,11 @@ metafile = true
 [[files]]
 file = "mods/luckperms.pw.toml"
 hash = "6ad4fe85740b1fa65e7190b3275dc467ea94c3184c9a657897a22d03484a1884"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "f3a9e417455555742ecdfbd8b93ace320719625ad3d04338f4ac69590e381429"
 metafile = true
 
 [[files]]

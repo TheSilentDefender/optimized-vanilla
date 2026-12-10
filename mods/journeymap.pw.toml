@@ -1,0 +1,13 @@
+name = "JourneyMap"
+filename = "journeymap-fabric-26.3-6.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/Oi8vqe12/journeymap-fabric-26.3-6.0.12.jar"
+hash-format = "sha512"
+hash = "f1317fb8ff17a1a3128407619347a58b812fb038d50567b154503b2897176f88a2ee0f5f62e92227aac75b060161b552e9b8b7327bb9a0449f44369da00b20ee"
+
+[update]
+[update.modrinth]
+mod-id = "lfHFW1mp"
+version = "Oi8vqe12"
