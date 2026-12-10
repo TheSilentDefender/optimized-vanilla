@@ -1,6 +1,90 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "99bc2793d7b590e87e264c7f775d758bcf6bc988468b0e81214ef9695a152f41"
+
+[[files]]
+file = "config/ImageFrame/config.yml"
+hash = "dfad0ff2b84e9cd9654d45f4ea6d2b500752e5f1feece1d09e073cc71b8d9cad"
+
+[[files]]
+file = "config/async.toml"
+hash = "5f8067a595882e092fef287c2b15db00f44299a80cd5a85a1568dfafa929f93d"
+
+[[files]]
+file = "config/c2me.toml"
+hash = "8764a6f0f14a99d0d5daa3534ff7ea8da476e619a320663f92ef04746f9de7e5"
+
+[[files]]
+file = "config/ferritecore.mixin.properties"
+hash = "fc4d7a195210fb6d32cdfc5a255b6d555ab0225da1a929b61d17dd6b5648c2ba"
+
+[[files]]
+file = "config/flan/flan_config.json"
+hash = "86c5dc643d72b9d5fb128da58e877ded06a5cbf6669b966b254f7c3ce14fc329"
+
+[[files]]
+file = "config/head-index.json"
+hash = "3a200e19bbbb9fd66d36de050b0d2a2bbb7e721b7c2c686e593d0095a69b4755"
+
+[[files]]
+file = "config/jei/server/world/default/jei-server.ini"
+hash = "6aa62aae9f63c7a0d200d61d76ba588e1eb3e3e9c193c49854f79af5887ef04c"
+
+[[files]]
+file = "config/journeymap-server.json"
+hash = "e88f6b70dc42ffb6756070c639d8b0f1546a2d5778829d473a4e65ff67ad0a01"
+
+[[files]]
+file = "config/ledger.toml"
+hash = "01acc79dbd3f15668cbf2be30ff66f9c4f10357066b997e29327c6cee4f8eb92"
+
+[[files]]
+file = "config/lingua_bib.json"
+hash = "986ed19ef024b1c4dd2ff7b31bef04eb5609bfa23bf1fa2b319258513c80e44a"
+
+[[files]]
+file = "config/lithium.properties"
+hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
+
+[[files]]
+file = "config/luckperms/luckperms.conf"
+hash = "c1391f3776f7ae337553bbdaaadddc8775a85dfa008e5d0d933106084fde7a89"
+
+[[files]]
+file = "config/railoptimization.json"
+hash = "3bceedfa760a87699edb96c3220123a37e4f37bdf9bb733709f0fcea1f2d3d78"
+
+[[files]]
+file = "config/recipecooldown.toml"
+hash = "4f39373e9561950b9bee773e1fd8205f23e748111cb0b5e4b432c5629f8a7d9b"
+
+[[files]]
+file = "config/spark/config.json"
+hash = "230ef74f58b4ebfb809cc474e881be3462ede61d56a86437e935b4a3a1ac99f3"
+
+[[files]]
+file = "config/structure_layout_optimizer.jsonc"
+hash = "5a9058652bc0b88b8810e0b94eba0e1a90cbff2472845c53a7e67442682a1579"
+
+[[files]]
+file = "config/universal-graves/config.json"
+hash = "17679216cedda03c1d2b87f643fc8cbbd81376c2270ff7b23ed073f91b6b3765"
+
+[[files]]
+file = "config/vmp.properties"
+hash = "46c3b840227af8091240c4d2705505ff1701e7843bd183b1f0bd96c1d5bc8e05"
+
+[[files]]
+file = "config/voxyserver.json"
+hash = "f16c0f9c466b869e15893564fc4c12178a725eb9b66da8e7cb8f335b4adfb7f0"
+
+[[files]]
+file = "config/zfastnoise.mixin.toml"
+hash = "cb52d3d105a39f52240ca6208766de8f24811834a888a8e2a76c5ddb9acbbd90"
+
+[[files]]
 file = "mods/adaptiveview.pw.toml"
 hash = "cd6932d74cedf5ae9a9777afef6cd4b2cf5e592f80f0a23e966b44996a68767b"
 metafile = true
@@ -162,7 +246,7 @@ metafile = true
 
 [[files]]
 file = "mods/voxy.pw.toml"
-hash = "0e46399114a5e8651ead7f92be41231fba0a077fa34a2c4b8b5aeba601165d9f"
+hash = "1ec1843ef5e1fb3abb650df566dfdabd5cab15a2ae772db6e3bf07b46c16099c"
 metafile = true
 
 [[files]]

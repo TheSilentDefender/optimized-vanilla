@@ -1,0 +1,14 @@
+{
+  "lodStreamRadius": 4096,
+  "maxSectionsPerTickPerPlayer": 100,
+  "sectionsPerPacket": 50,
+  "generateOnChunkLoad": true,
+  "generateOnChunkUnload": true,
+  "tickInterval": 5,
+  "workerThreads": 3,
+  "dirtyTrackingEnabled": true,
+  "dirtyTrackingInterval": 40,
+  "debugTrackingEnabled": false,
+  "debugTrackingInterval": 200,
+  "hashSyncEnabled": true
+}

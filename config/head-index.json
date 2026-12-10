@@ -1,0 +1,12 @@
+{
+  "_licenseComment": "Enter your license key below. Register here: https://minecraft-heads.com/wiki/minecraft-heads/api-v2-for-users",
+  "license": "rn4HIT+l/BCEwf4Ie7bOSf8oN92hWLAixK32f1IEGPY+njYd3p2ndjE0DGftjjPz4nFWgfn9Bjh4Ix6I28eRdg\u003d\u003d",
+  "_permissionComment": "The default permission level for the commands. Set to 0 to allow all players access",
+  "permissionLevel": 2,
+  "_economyComment": "The type of economy to use. Set to FREE to disable economy, ITEM to use an item, TAG to use a tag, ECONOMY to use an economy currency, LEVEL to use minecraft levels, or LEVELPOINTS to use level points",
+  "economyType": "FREE",
+  "_costComment": "The identifier for the item, tag or currency to use for the cost, only needed if economyType is set to ITEM, TAG, or ECONOMY",
+  "costType": "minecraft:diamond",
+  "_costAmountComment": "The amount of the item, currency or level to use for the cost",
+  "costAmount": 1
+}
