@@ -1,0 +1,13 @@
+name = "RailOptimization"
+filename = "railoptimization-2.5-snapshot.2+mc26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QSvN5pBU/versions/ySbDfqDa/railoptimization-2.5-snapshot.2%2Bmc26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "fbcf8703c39da517dbd3a28e370f1f10c0e167d266e5fdd7956eb2975ddd83c5361fd6b4633815b1aaac23b57764140cb9ce7d0c0868cc82b4e776d721521fa5"
+
+[update]
+[update.modrinth]
+mod-id = "QSvN5pBU"
+version = "ySbDfqDa"

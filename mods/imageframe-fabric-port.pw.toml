@@ -1,0 +1,13 @@
+name = "ImageFrame Fabric Port"
+filename = "imageframe-fabric-2.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WCSW1H0K/versions/wMCeopgz/imageframe-fabric-2.1.4.jar"
+hash-format = "sha512"
+hash = "d433ff8ffe602064c89ea0c172de9e94be39e869757763c3b1617b63be0f72b21f6bb0d052365264483ad6cec22793b3e4b425f01ed2a8a448505248b125d4e1"
+
+[update]
+[update.modrinth]
+mod-id = "WCSW1H0K"
+version = "wMCeopgz"

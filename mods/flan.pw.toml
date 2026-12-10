@@ -1,0 +1,13 @@
+name = "Flan"
+filename = "flan-26.3-1.12.9-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Si383TIH/versions/8PVcH9Li/flan-26.3-1.12.9-fabric.jar"
+hash-format = "sha512"
+hash = "e3c28d585fa518f645670e4b920272eb0af582737b816213a6b42f82c06d8f42ada82b747a7fb1d62f7fe2c7207f327b555ba3828a0691c3d957d508c7d0df36"
+
+[update]
+[update.modrinth]
+mod-id = "Si383TIH"
+version = "8PVcH9Li"

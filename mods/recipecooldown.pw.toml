@@ -1,0 +1,13 @@
+name = "RecipeCooldown"
+filename = "RecipeCooldown-1.1.0+26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7LEWYKTV/versions/v7KRefAi/RecipeCooldown-1.1.0%2B26.2.jar"
+hash-format = "sha512"
+hash = "fc43d4ae1310cb526bb0c31c26b328f7f8030347f03afca078643b2b758568834a90cf3b978e54c607bb5bb648947cf4090a928dfc5f067d6881b2d4a3848e42"
+
+[update]
+[update.modrinth]
+mod-id = "7LEWYKTV"
+version = "v7KRefAi"

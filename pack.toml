@@ -1,0 +1,13 @@
+name = "Vanilla Server"
+author = "TheSilentDefender"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "10aa577e5a0e6d8d2c8e658516d94e21e05fab0c002a8cc83286177cd6fa9a7c"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
