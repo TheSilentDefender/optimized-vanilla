@@ -131,6 +131,11 @@ hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
 metafile = true
 
 [[files]]
+file = "mods/sodium.pw.toml"
+hash = "9d08adfca3cc3b396cf3492b07f83e01b4eeb704081d5b46904a64e0da80165d"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
@@ -153,6 +158,11 @@ metafile = true
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
 hash = "d9d97625ca8e65c474f373012b72c02dc6b8bce909d5acc91561bc4e3d0cb705"
+metafile = true
+
+[[files]]
+file = "mods/voxy.pw.toml"
+hash = "0e46399114a5e8651ead7f92be41231fba0a077fa34a2c4b8b5aeba601165d9f"
 metafile = true
 
 [[files]]
