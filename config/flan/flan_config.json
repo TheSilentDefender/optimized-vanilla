@@ -1,6 +1,6 @@
 {
   "__comment": "For help with the config refer to https://github.com/Flemmli97/Flan/wiki/Config",
-  "configVersion": 7,
+  "configVersion": 4,
   "startingBlocks": -1,
   "maxClaimBlocks": -1,
   "ticksForNextBlock": 600,
@@ -199,15 +199,15 @@
     "flan:pickup": "TRUE",
     "flan:xp": "TRUE",
 
-    "flan:break": "FALSE",
-    "flan:place": "FALSE",
-    "flan:break_non_living": "FALSE",
-    "flan:bucket": "FALSE",
+    "flan:break": "TRUE",
+    "flan:place": "TRUE",
+    "flan:break_non_living": "TRUE",
+    "flan:bucket": "TRUE",
     "flan:trample": "FALSE",
     "flan:hurt_animal": "FALSE",
     "flan:hurt_player": "FALSE",
     "flan:hurt_named": "FALSE",
-    "flan:projectiles": "FALSE",
+    "flan:projectiles": "TRUE",
     "flan:endcrystal_place": "FALSE",
     "flan:fake_player": "FALSE",
 
