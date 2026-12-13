@@ -185,6 +185,10 @@ hash = "6ad4fe85740b1fa65e7190b3275dc467ea94c3184c9a657897a22d03484a1884"
 metafile = true
 
 [[files]]
+file = "mods/luckperms/luckperms-h2-v2.mv.db"
+hash = "b9358b1de6ca7805f7e2277036591d41bb44fe9ec30634ae5a9b5420e6260185"
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f3a9e417455555742ecdfbd8b93ace320719625ad3d04338f4ac69590e381429"
 metafile = true
