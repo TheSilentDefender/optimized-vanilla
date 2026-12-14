@@ -26,7 +26,7 @@ hash = "60d6e4b05202803853f2d22a3e3136f4c114f2db9c35985eaaec3f118d2a8452"
 
 [[files]]
 file = "config/head-index.json"
-hash = "3a200e19bbbb9fd66d36de050b0d2a2bbb7e721b7c2c686e593d0095a69b4755"
+hash = "9a833332232174df91cfc5de6d810898d20fe9e1cb165fb1fde50d0b004bfb95"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -160,11 +160,6 @@ hash = "0598bd1828bea4bc97f6af58ececc9fb54c2a07a016270fab68beec0dd2e8234"
 metafile = true
 
 [[files]]
-file = "mods/journeymap.pw.toml"
-hash = "7b9181ec706ba771cd78598dfd78dff295b4f2c7b08b13e1c1a179a0f2564beb"
-metafile = true
-
-[[files]]
 file = "mods/krypton.pw.toml"
 hash = "4d8432eed6984a86acf6c9f056755b3f9082eb8fcb5b3f37e96498e7871e40c9"
 metafile = true
@@ -186,7 +181,7 @@ metafile = true
 
 [[files]]
 file = "mods/luckperms/luckperms-h2-v2.mv.db"
-hash = "b9358b1de6ca7805f7e2277036591d41bb44fe9ec30634ae5a9b5420e6260185"
+hash = "0a7b2553f2093431d83df47ddaf178866983a07b909b863a3f1981ee1784a78f"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
